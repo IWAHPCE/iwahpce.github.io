@@ -10,7 +10,7 @@ period: "March 1, 2027"
 The IWAHPCE 2027 workshop will be held in conjunction with [SupercomputingAsia 2027](https://www.sc-asia.org/) in Singapore.
 
 * **Date**: Monday March 1st, 2027
-* **Time**: TBA
+* **Time**: full day (9:30am-12:30pm, 1:30pm–4:30pm SGT)
 * **Location**: Singapore.
 
 ## Important Dates
@@ -18,8 +18,6 @@ The IWAHPCE 2027 workshop will be held in conjunction with [SupercomputingAsia 2
 * **Workshop paper submission deadline:** 8 December 2026, Anywhere on Earth (AoE)
 * **Notification of acceptance:** 22 December 2026, AoE
 * **Camera-ready paper deadline:** 8 January 2027, AoE
-
-Submission details will be announced here.
 
 All questions about submissions should be emailed to [iwahpce@ml.riken.jp](mailto:iwahpce@ml.riken.jp).
 
@@ -41,9 +39,11 @@ The IWAHPCE 2027 workshop will be held in conjunction with [SupercomputingAsia 2
 - Artificial Intelligence and Machine Learning
 - Emerging Technologies
 
-## Paper Submission
+## Submission Guidelines
 
-All papers must be original and not simultaneously submitted to another journal or conference. Paper format, page limits, and submission instructions will be announced once the SCA2027 workshop submission guidance is available.
+- Authors must submit papers through the SCA2027 online submission system.
+- Technical papers must be no more than 16 pages, including figures and references, submitted in PDF format and follow the ACM Proceedings Style in a single-column format.
+- The work must be original and must not have been published or submitted elsewhere. We will adopt a one-pass review process with no author rebuttal period.
 
 All submissions will be peer-reviewed by the PC members. The review process is double-blind; please do not include the names of authors or other identifying information in submitted manuscripts.
 
