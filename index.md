@@ -11,7 +11,7 @@ The IWAHPCE 2027 workshop will be held in conjunction with [SupercomputingAsia 2
 
 * **Date**: Monday March 1st, 2027
 * **Time**: full day (9:30am-12:30pm, 1:30pm–4:30pm SGT)
-* **Location**: Singapore.
+* **Location**: Marina Bay Sands Expo & Convention Centre, Singapore
 
 ## Important Dates
 
