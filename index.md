@@ -10,14 +10,14 @@ period: "March 1, 2027"
 The IWAHPCE 2027 workshop will be held in conjunction with [SupercomputingAsia 2027](https://www.sc-asia.org/) in Singapore.
 
 * **Date**: Monday March 1st, 2027
-* **Time**: full day (9:30am-12:30pm, 1:30pm–4:30pm SGT)
+* **Time**: Full Day (9:30am-12:30pm, 1:30pm–4:30pm SGT)
 * **Location**: Marina Bay Sands Expo & Convention Centre, Singapore
 
 ## Important Dates
 
-* **Workshop paper submission deadline:** 8 December 2026, Anywhere on Earth (AoE)
-* **Notification of acceptance:** 22 December 2026, AoE
-* **Camera-ready paper deadline:** 8 January 2027, AoE
+* **Workshop paper submission deadline:** <s>8 December 2026, Anywhere on Earth (AoE)</s> <span style="color: #d02b2b;">23 December 2026 (AoE)</span>
+* **Notification of acceptance:** <s>22 December 2026, AoE</s> <span style="color: #d02b2b;">13 January 2027 (AoE)</span>
+* **Camera-ready paper deadline:** <s>8 January 2027, AoE</s> <span style="color: #d02b2b;">27 January 2027 (AoE)</span>
 
 All questions about submissions should be emailed to [iwahpce@ml.riken.jp](mailto:iwahpce@ml.riken.jp).
 
